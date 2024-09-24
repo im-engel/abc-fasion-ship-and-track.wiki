@@ -1,0 +1,1 @@
+## TODO: Due to lack of time, I wasn't able to create unit tests though I plan to use jest to run all unit test to the components
