@@ -8,6 +8,7 @@ This website is built using [TypeScript](https://www.typescriptlang.org/), [Reac
 * [[🐤 Getting Started]] - New to this project? Start here
 * [[⚓ Deployment]]
 * [[🧪 Testing]]
+* [[🧩 Solutions and further enhancements]]
 ***
 ### Video Recording
 Sucessfully rendering data
