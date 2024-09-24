@@ -9,7 +9,16 @@ This website is built using [TypeScript](https://www.typescriptlang.org/), [Reac
 * [[⚓ Deployment]]
 * [[🧪 Testing]]
 ***
+### Video Recording
+Sucessfully rendering data
 
+[Sucessfully rendering data](https://github.com/user-attachments/assets/b1d89703-10f5-4385-b943-072a353e332c)
+
+Rendered an error when an issue was encountered while sending a request to the API
+
+[Rendered an error when an issue was encountered while sending a request to the API](https://github.com/user-attachments/assets/cb8b0303-d25c-4562-ab94-44492ded7177)
+
+***
 This repo is powered by:
 * ⏭️ [NodeJS](https://nodejs.org/en) -  A runtime environment that allows you to execute JavaScript code on the server side, enabling the creation of scalable, high-performance network applications.
 * ⚛️ [ReactJS](https://react.dev/) - A JavaScript library for building user interfaces, primarily focused on creating reusable components and efficiently managing the state of dynamic web applications.
