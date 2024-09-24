@@ -6,10 +6,9 @@ This website is built using [TypeScript](https://www.typescriptlang.org/), [Reac
 ***
 ### Table of Contents
 * [[🐤 Getting Started]] - New to this project? Start here
-* [[🏛️ Architecture]]
-* [[🧩 Dependencies]]
 * [[⚓ Deployment]]
 * [[🧪 Testing]]
+* [[🧩 Dependencies]]
 ***
 
 This repo is powered by:
