@@ -1,0 +1,1 @@
+## TODO: setup project's deployment. We can use github actions to deploy the project
